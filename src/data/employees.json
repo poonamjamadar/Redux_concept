@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "age": 28,
+    "role": "Software Engineer",
+    "city": "Pune",
+    "image": "https://randomuser.me/api/portraits/men/1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Priya Sharma",
+    "age": 25,
+    "role": "Data Analyst",
+    "city": "Mumbai",
+    "image": "https://randomuser.me/api/portraits/women/2.jpg"
+  }
+]
